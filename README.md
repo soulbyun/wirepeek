@@ -1,20 +1,18 @@
 # Wirepeek
 
-Monitor local de conexões TCP/UDP e processos. Não encerra, bloqueia nem altera conexões ou processos.
+Monitor local de conexões TCP/UDP e processos. Projetado para estudos de rede e segurança com LLMs.
 
 ## Recursos
 
-- Atualização da tabela a cada 2 segundos, com programa, PID, protocolo, endereços, estado e detalhes do processo.
+- Tabelas de programa, PID, protocolo, endereços, estado e detalhes do processo.
 - Regras para portas, serviços expostos, caminhos, nomes de componentes do Windows e cadeia de processos.
 - Linha de base local e detecção de beaconing por histórico SQLite.
 - Domínios externos obtidos do cache DNS do Windows, sem consulta à internet.
 - Busca, filtros, histórico de 30 dias, lista de confiança e ocultação de conexões locais.
 - Filtro de exibição estilo Wireshark, com campos, operadores e CIDR para IP.
 - Agrupamento das conexões por programa, com expansão para ver os detalhes de cada conexão.
-- Clique em um grupo para abrir ou fechar; role ou arraste o rodapé para ver mais teclas. Todas as teclas também funcionam por clique.
-- Ordem fixa do rodapé: Buscar | Filtro | Agrupar | Pausar | IA Analysis | Trust | Base | Wireshark | Locais | Hist | PT/BR | Log | Atual. | Sair.
 - Relatórios HTML e JSON com resumo e conexões atuais.
-- Análise opcional por Ollama local, iniciada pelo usuário.
+- Análise opcional por Ollama 3.2/qwen3.5:2b local
 
 ## Estrutura do projeto
 
