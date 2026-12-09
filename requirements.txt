@@ -1,2 +1,2 @@
 psutil>=5.9
-textual>=0.50
+textual>=0.63
